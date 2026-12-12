@@ -2,18 +2,12 @@
   {
     "path": "/ChenGan666/ZSN.AgentBrook",
     "title": "Overview",
-    "count": 5,
-    "uniques": 5
+    "count": 9,
+    "uniques": 6
   },
   {
     "path": "/ChenGan666/ZSN.AgentBrook/blob/HEAD/ZSN.AgentBrook.Web.Manage/Areas/Manage/Views/Agent/Edit.cshtml",
     "title": "/blob/HEAD/ZSN.AgentBrook.Web.Manage/Areas/Manage/Views/Agent/Edit.cshtml",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/ChenGan666/ZSN.AgentBrook/pulse",
-    "title": "/pulse",
     "count": 2,
     "uniques": 1
   },
@@ -26,12 +20,6 @@
   {
     "path": "/ChenGan666/ZSN.AgentBrook/branches",
     "title": "/branches",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/ChenGan666/ZSN.AgentBrook/graphs/traffic",
-    "title": "/graphs/traffic",
     "count": 1,
     "uniques": 1
   },

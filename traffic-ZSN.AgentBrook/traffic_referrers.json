@@ -1,7 +1,12 @@
 [
   {
     "referrer": "agentbrook.com",
-    "count": 4,
-    "uniques": 4
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "referrer": "Baidu",
+    "count": 1,
+    "uniques": 1
   }
 ]
