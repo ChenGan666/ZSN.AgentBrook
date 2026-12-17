@@ -983,14 +983,14 @@
       "uniques": 3
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 8,
-      "uniques": 8
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 23,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
